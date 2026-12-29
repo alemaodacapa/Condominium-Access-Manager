@@ -40,3 +40,38 @@
 
 <h2 align="center">📁 Estrutura do Projeto</h2>
 
+
+---
+
+## 🚀 Deploy — portariaprotech.com.br (Hostinger via SSH)
+
+### 1. Chave SSH (já gerada neste ambiente)
+- Privada: `~/.ssh/portariaprotech_ed25519` (NUNCA sai daqui)
+- Pública: adicione no hPanel → **Segurança → SSH Keys** (cole o conteúdo de `.pub`)
+
+### 2. Dados de acesso SSH da Hostinger
+Encontre em hPanel → **Site → Detalhes do plano → Acesso SSH**:
+- Usuário: normalmente `u<id>` (ex.: `u103709884`)
+- Host: `portariaprotech.com.br` (ou IP do servidor)
+- Porta: **65002** (padrão Hostinger)
+
+Teste: `ssh -p 65002 -i ~/.ssh/portariaprotech_ed25519 u<id>@portariaprotech.com.br`
+
+### 3. Banco de dados (hPanel → Sites → Bancos de dados MySQL)
+Crie banco + usuário e rode o schema:
+```bash
+mysql -h localhost -u u<id>_admin -p u<id>_cam < database/db.sql
+```
+
+### 4. Configuração local (fora do Git)
+```bash
+cp config/config.local.example.php config/config.local.php   # preencha credenciais do MySQL
+```
+
+### 5. Deploy automatizado
+```bash
+./deploy.sh u<id>@portariaprotech.com.br 65002
+```
+
+### 6. DNS
+No Registro.br, aponte para os nameservers da Hostinger (`ns1.dns-parking.com`, `ns2.dns-parking.com`) ou crie registro A para o IP do servidor. SSL automático: hPanel → **Segurança → SSL**.
