@@ -272,6 +272,15 @@ INSERT INTO users (name, email, password_hash, role, active) VALUES
 ('Administrador', 'admin@portariaprotech.com.br',
  '$2y$10$J5LKh9aEP8xTMpJWvc24e.bDeZDA4JNmmXYOoLBK9EgvZAlyPuMiW', 'admin', 1);
 
+-- Contas de teste por perfil (usuário: summerside.mercadoshops@gmail.com)
+INSERT INTO users (name, email, password_hash, role, active) VALUES
+('Summer Side (TI/Administração)', 'ti.portariaprotech@gmail.com', '$2y$10$ID5xGeuxZFj65c2bW2UYfeFwWSF..2vdSNKbCUPnFD/cNTKhDoSa2', 'admin', 1),
+('Summer Side (Gerência Geral)', 'gerencia.portariaprotech@gmail.com', '$2y$10$ID5xGeuxZFj65c2bW2UYfeFwWSF..2vdSNKbCUPnFD/cNTKhDoSa2', 'manager', 1),
+('Summer Side (Recursos Humanos)', 'rh.portariaprotech@gmail.com', '$2y$10$ID5xGeuxZFj65c2bW2UYfeFwWSF..2vdSNKbCUPnFD/cNTKhDoSa2', 'hr', 1),
+('Summer Side (Portaria)', 'portaria.portariaprotech@gmail.com', '$2y$10$ID5xGeuxZFj65c2bW2UYfeFwWSF..2vdSNKbCUPnFD/cNTKhDoSa2', 'reception', 1),
+('Summer Side (Funcionário/Prestador)', 'funcionario.portariaprotech@gmail.com', '$2y$10$ID5xGeuxZFj65c2bW2UYfeFwWSF..2vdSNKbCUPnFD/cNTKhDoSa2', 'staff', 1),
+('Summer Side (Morador)', 'morador.portariaprotech@gmail.com', '$2y$10$ID5xGeuxZFj65c2bW2UYfeFwWSF..2vdSNKbCUPnFD/cNTKhDoSa2', 'resident', 1);
+
 INSERT INTO units (block, number) VALUES
 ('Torre A', '11'), ('Torre A', '12'), ('Torre B', '21');
 
