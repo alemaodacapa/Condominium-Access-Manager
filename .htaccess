@@ -1,0 +1,21 @@
+# Portaria ProTech – Apache (Hostinger)
+
+# Página inicial: raiz do site mostra a landing page
+DirectoryIndex home.php index.php
+
+# Bloqueia acesso direto a arquivos sensíveis
+<FilesMatch "^(config\.local\.php|db\.sql|deploy\.sh|README\.md|LICENSE)$">
+  Require all denied
+</FilesMatch>
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Protege diretórios internos
+  RewriteRule ^(config|database|includes|middleware)(/|$) - [F,L]
+
+  # /index.php?pg=x continua funcionando normalmente
+</IfModule>
+
+# Desativa listagem de diretórios
+Options -Indexes
