@@ -16,7 +16,7 @@ class CrudPage
         public array $fields,          // [['name','label','type'=>'text|select|file|textarea|date|datetime|number','options'=>[..],'required'=>bool,'placeholder'=>..]]
         public array $columns,         // [['key','label','type'=>'text|badge|image|date']]
         public array $writeRoles = ['admin','manager','reception'],
-        public array $listRoles = null, // null = qualquer logado
+        public ?array $listRoles = null, // null = qualquer logado
         public string $uploadSubdir = 'general',
         public string $badgeMap = '',   // JSON literal p/ JS
         public string $extraJs = ''

@@ -42,7 +42,11 @@
     },
 
     badge(text, cls) {
-      return `<span class="badge ${cls || 'badge-gray'}">${text}</span>`;
+      return `<span class="badge ${cls || 'badge-gray'}">${this.esc(text)}</span>`;
+    },
+
+    esc(s) {
+      return String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
     },
 
     modalOpen(id) {

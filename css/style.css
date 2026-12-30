@@ -132,3 +132,15 @@ tr:hover td{background:#f8fafc}
   .burger{display:block}
   .user-meta{display:none}
 }
+
+/* Utilitários extras (páginas CFTV, cancelas, admin) */
+.btn-sm{padding:.3rem .6rem;font-size:.8rem}
+.grid-cams{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:1rem}
+.cam-card{padding:0;overflow:hidden}
+.cam-foot{display:flex;gap:.5rem;padding:.6rem .8rem}
+.cam-body iframe{width:100%;height:100%;border:0}
+.modal-lg{max-width:900px;width:92%}
+.gate-item{display:flex;justify-content:space-between;align-items:center;gap:.8rem;padding:.7rem;border:1px solid var(--border,#e2e8f0);border-radius:10px;flex-wrap:wrap}
+.alert-green{background:#dcfce7;color:#166534}
+.alert-red{background:#fee2e2;color:#991b1b}
+details summary{cursor:pointer}

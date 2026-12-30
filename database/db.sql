@@ -269,7 +269,7 @@ CREATE TABLE IF NOT EXISTS audit_log (
 -- ============================================================
 -- Senha padrão do admin: Admin@123  (TROQUE APÓS O PRIMEIRO LOGIN!)
 INSERT INTO users (name, email, password_hash, role, active) VALUES
-('Administrador', 'admin@painelsummerside.com.br',
+('Administrador', 'admin@portariaprotech.com.br',
  '$2y$10$J5LKh9aEP8xTMpJWvc24e.bDeZDA4JNmmXYOoLBK9EgvZAlyPuMiW', 'admin', 1);
 
 INSERT INTO units (block, number) VALUES
